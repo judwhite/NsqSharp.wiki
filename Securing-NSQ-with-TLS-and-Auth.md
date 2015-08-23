@@ -1,6 +1,6 @@
 To generate a new public/private key pair:
 
-'openssl req -x509 -newkey rsa:2048 -keyout privatekey.pem -out cert.pem -days 365 -nodes'
+`openssl req -x509 -newkey rsa:2048 -keyout privatekey.pem -out cert.pem -days 365 -nodes`
 
 To convert a public/private key pair in PEM format to PKCS#12:
 
@@ -35,5 +35,5 @@ Convert PKSC#12 to PEM:
 `openssl pkcs12 -in nsq.pfx -out privatekey.pem -nodes -nocerts`
 
 Resources:
-https://en.wikipedia.org/wiki/Public-key_cryptography
-https://www.sslshopper.com/article-most-common-openssl-commands.html
+- https://en.wikipedia.org/wiki/Public-key_cryptography
+- https://www.sslshopper.com/article-most-common-openssl-commands.html
