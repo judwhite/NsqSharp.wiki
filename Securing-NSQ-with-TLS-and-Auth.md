@@ -1,6 +1,12 @@
 To generate a new public/private key pair:
 
-`openssl req -x509 -newkey rsa:2048 -keyout privatekey.pem -out cert.pem -days 365 -nodes`
+`openssl req -x509 -newkey rsa:2048 -keyout privatekey.pem -out cert.pem -days 3650 -nodes`
+
+Tip: Make sure the Common Name is your hostname or FQDN, whichever you'll be using to connect to nsqd.
+
+Create a CSR:
+
+`openssl req -out CSR.csr -key privatekey.pem -new`
 
 To convert a public/private key pair in PEM format to PKCS#12:
 
@@ -37,3 +43,4 @@ Convert PKSC#12 to PEM:
 Resources:
 - https://en.wikipedia.org/wiki/Public-key_cryptography
 - https://www.sslshopper.com/article-most-common-openssl-commands.html
+- https://jamielinux.com/docs/openssl-certificate-authority
