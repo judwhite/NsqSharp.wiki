@@ -36,6 +36,7 @@ Resources:
 - https://en.wikipedia.org/wiki/Public-key_cryptography
 - https://www.sslshopper.com/article-most-common-openssl-commands.html
 - https://jamielinux.com/docs/openssl-certificate-authority
+- http://tools.ietf.org/html/rfc5280#page-71
 
 Windows:
 - http://stackoverflow.com/questions/7331666/c-sharp-how-can-i-validate-a-root-ca-cert-certificate-x509-chain
