@@ -45,3 +45,4 @@ Resources:
 - https://www.sslshopper.com/article-most-common-openssl-commands.html
 - https://jamielinux.com/docs/openssl-certificate-authority
 - http://stackoverflow.com/questions/7331666/c-sharp-how-can-i-validate-a-root-ca-cert-certificate-x509-chain
+- http://stackoverflow.com/questions/23935820/how-can-i-create-a-p12-file-without-a-private-key
