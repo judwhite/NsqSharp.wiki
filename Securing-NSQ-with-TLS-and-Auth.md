@@ -1,4 +1,4 @@
-*Note: This document is still being worked on as of 2015-08-23.*
+*Note: This document is still being worked on as of 2015-08-23. It's currently a scratch pad for a tutorial.*
 
 To generate a new public/private key pair:
 
@@ -36,7 +36,11 @@ Resources:
 - https://en.wikipedia.org/wiki/Public-key_cryptography
 - https://www.sslshopper.com/article-most-common-openssl-commands.html
 - https://jamielinux.com/docs/openssl-certificate-authority
+
+Windows:
 - http://stackoverflow.com/questions/7331666/c-sharp-how-can-i-validate-a-root-ca-cert-certificate-x509-chain
 - http://stackoverflow.com/questions/23935820/how-can-i-create-a-p12-file-without-a-private-key
+
+More Windows:
 - http://blog.didierstevens.com/2015/03/30/howto-make-your-own-cert-with-openssl-on-windows
 - http://www.jayway.com/2014/09/03/creating-self-signed-certificates-with-makecert-exe-for-development
