@@ -26,9 +26,11 @@ To convert a public/private key pair in PEM format to PKCS#12:
 
 Convert PKSC#12 to PEM:
 
-`openssl pkcs12 -in nsq.pfx -out keystore.pem -nodes`
-`openssl pkcs12 -in nsq.pfx -out cert.pem -nodes -nokeys`
-`openssl pkcs12 -in nsq.pfx -out privatekey.pem -nodes -nocerts`
+```
+openssl pkcs12 -in nsq.pfx -out keystore.pem -nodes
+openssl pkcs12 -in nsq.pfx -out cert.pem -nodes -nokeys
+openssl pkcs12 -in nsq.pfx -out privatekey.pem -nodes -nocerts
+```
 
 Resources:
 - https://en.wikipedia.org/wiki/Public-key_cryptography
