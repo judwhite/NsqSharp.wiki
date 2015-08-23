@@ -8,17 +8,17 @@ Tip: Make sure the Common Name is your hostname or FQDN, whichever you'll be usi
 
 To allow nsqd to accept TLS upgrade requests:
 
-`nsqd.exe -tls-cert="cert.pem" -tls-key="privatekey.pem"`
+`nsqd -tls-cert="cert.pem" -tls-key="privatekey.pem"`
 
 To enforce TLS:
 
-`nsqd.exe -tls-cert="cert.pem" -tls-key="privatekey.pem" -tls-required=1`
+`nsqd -tls-cert="cert.pem" -tls-key="privatekey.pem" -tls-required=1`
 
 Note: `-tls-required=1` effectively shuts off the HTTP endpoint.
 
 To listen on HTTPS:
 
-`nsqd.exe -tls-cert="cert.pem" -tls-key="privatekey.pem" -tls-required=1 -https-address=0.0.0.0:4152`
+`nsqd -tls-cert="cert.pem" -tls-key="privatekey.pem" -tls-required=1 -https-address=0.0.0.0:4152`
 
 To convert a public/private key pair in PEM format to PKCS#12:
 
