@@ -1,3 +1,5 @@
+NSQ docs: http://nsq.io/clients/building_client_libraries.html#a-namebackoffbackoffa
+
 When an exception occurs throwing the exception from your handler is often the best method of dealing with it. Your handler's `Execute` method is wrapped in a try/catch by the NSQ client, your message will be requeued, and the exception details will be sent to the `IMessageAuditor` you have configured for logging.
 
 The default when an exception is thrown is "requeue with backoff" – this is the kind of behavior you want if your dependencies are hiccuping and need some time to recover; if you don't know the source of the problem it's good to allow the default behavior by allowing the exception to bubble up. If you have code which is throwing when it should be handling a situation gracefully (i.e. not a timeout or service fault) this can significantly impact your throughput on that topic since you'll be in a backoff state much more often. The good aspect is you'll probably notice a queue that's draining slowly and go fix the problem.
